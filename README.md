@@ -27,48 +27,30 @@ My current interests sit at the intersection of **AI/ML, Generative AI, data int
 
 ## Featured projects
 
-### [NeuroSync](https://github.com/harshvardhan-it/NeuroSync)
-**AI-powered business and decision intelligence platform**
+### [StratIQ](https://github.com/harshvardhan-it/StratIQ)
+I built StratIQ to make business data easier to act on, bringing KPI analysis, anomaly detection, forecasting, and scenario comparisons into one workflow.
 
-An application for turning structured business data into actionable analysis, including KPI tracking, anomaly detection, forecasting, risk signals, and AI-assisted recommendations.
+`React 19` `Vite` `Python` `FastAPI` `Pandas`
 
-`React` `FastAPI` `Python` `Pandas` `PostgreSQL` `JWT` `Groq`
+### [MindVault](https://github.com/harshvardhan-it/MindVault)
+A personal knowledge workspace for notes and documents, with a grounded AI assistant and a visual knowledge graph.
 
-[Live application](https://neuro-sync-phi.vercel.app)
+`React` `TypeScript` `FastAPI` `Python` `MongoDB Atlas`
 
-### [PahchanAI](https://github.com/harshvardhan-it/PahchanAI)
-**AI-Based Missing Person Identification System**
+### [THANOS](https://github.com/harshvardhan-it/THANOS)
+An AI workspace that brings multiple model providers together with an interactive 3D execution experience.
 
-A computer-vision project that combines face detection, facial embeddings, and vector similarity search to surface potential identity matches for human review.
-
-`React` `Node.js` `Express` `MongoDB` `Python` `OpenCV` `FaceNet` `FAISS`
-
-[Live application](https://pahchan-ai.vercel.app)
+`React` `TypeScript` `FastAPI` `Python` `Three.js` `WebSockets`
 
 ### [SSSMP Portal](https://github.com/harshvardhan-it/sssmp-portal)
-**Bilingual membership and administration portal**
-
-A Hindi-English membership portal for a teachers' organization in Madhya Pradesh, with public information, guided member registration, printable digital membership cards, and a separate Express/MongoDB backend for members, locations, admin, memberships, and test-mode payments.
+A Hindi-English membership portal for teachers in Madhya Pradesh, with guided registration and admin workflows. Payments remain in test mode.
 
 `React` `TypeScript` `Vite` `Tailwind CSS` `Node.js` `Express` `MongoDB`
 
-[Live application](https://sssmp-frontend.onrender.com)
+### [PahchanAI](https://github.com/harshvardhan-it/PahchanAI)
+A computer-vision prototype that connects face detection, embeddings, and similarity search in a simple web workflow.
 
-### [MindVault](https://github.com/harshvardhan-it/MindVault)
-**AI Personal Knowledge Management**
-
-An AI-powered knowledge base for notes, PDFs, DOCX, and web pages, with MongoDB Atlas Vector Search, hybrid keyword + vector retrieval, a grounded NVIDIA assistant with source citations, and a React 19/TypeScript frontend backed by FastAPI.
-
-`React 19` `TypeScript` `FastAPI` `Python` `MongoDB Atlas` `NVIDIA NIM`
-
-[Live application](https://mindvault-web-app.onrender.com)
-
-### [Portfolio](https://github.com/harshvardhan-it/Portfolio)
-**Personal engineering portfolio**
-
-A central place for my projects, technical interests, experience, and professional profile.
-
-[Visit portfolio](https://harsh-portfolio-sdm2.onrender.com)
+`React` `Node.js` `Express` `MongoDB` `Python` `OpenCV` `FaceNet` `FAISS`
 
 > I also maintain and explore other repositories here. For forked or collaborative projects, I aim to make the original source and my own contributions clear.
 
